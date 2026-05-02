@@ -17,7 +17,7 @@ export default function Page(){
         <h1>Food App</h1>
         <div className="flex gap-6">
           {["home","menu","orders","contact"].map(p=>(
-            <button key={p} onClick={()=>setPage(p)}>{p}</button>
+            <button key={p} onClick={()=>setPage(p as "home" | "menu" | "orders" | "contact")}>{p}</button>
           ))}
         </div>
       </nav>
